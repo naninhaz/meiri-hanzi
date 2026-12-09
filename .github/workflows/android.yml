@@ -14,10 +14,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
       - uses: gradle/actions/setup-gradle@v4
       - name: Preparar SDK
-        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+        run: |
+          sdk_manager="$(command -v sdkmanager || find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager -print -quit)"
+          test -x "$sdk_manager"
+          "$sdk_manager" --sdk_root="$ANDROID_HOME" 'platforms;android-36' 'build-tools;36.0.0'
       - name: Validar conteúdo e regras de aprendizagem
         run: |
           python3 scripts/check_content.py
@@ -49,7 +51,8 @@ jobs:
           ./gradlew :app:assembleRelease
           mkdir -p dist
           cp app/build/outputs/apk/release/app-release.apk dist/MeiriHanzi-v1.0.apk
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose dist/MeiriHanzi-v1.0.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs dist/MeiriHanzi-v1.0.apk | tee "$RUNNER_TEMP/apk-signature.txt"
+          grep -Fx 'Signer #1 certificate SHA-256 digest: fdea6ece8404df5b20286ee3f0feb7d86be8f7a13e4964ae9475a5b6c85ce202' "$RUNNER_TEMP/apk-signature.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: MeiriHanzi-APK

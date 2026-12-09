@@ -4,7 +4,7 @@ Aplicativo Android de estudo de mandarim para iniciantes, em português brasilei
 
 ## Instalação no celular
 
-1. Abra a [release v1.0](https://github.com/naninhaz/meiri-hanzi/releases/tag/v1.0) e baixe **MeiriHanzi-v1.0.apk** em **Assets**.
+1. Baixe [MeiriHanzi-v1.0.apk](https://raw.githubusercontent.com/naninhaz/meiri-hanzi/7539bd41c29bbda12b0fbe0f5c58c6cd998460de/MeiriHanzi-v1.0.apk) na [release v1.0](https://github.com/naninhaz/meiri-hanzi/releases/tag/v1.0).
 2. Abra o APK em **Downloads** ou no app **Arquivos**. Se o Android pedir, permita temporariamente que esse app instale arquivos APK, então toque em **Instalar**.
 3. Abra **每日汉字**, toque em **Começar** e permita as notificações se quiser responder pelo bloqueio e receber o relatório.
 4. Em **Hoje → Tela de bloqueio**, ajuste a prévia e toque em **Ativar papel de parede**. Bloqueie o celular e confira se a posição deixa espaço para o relógio, as notificações e o leitor de digitais.
