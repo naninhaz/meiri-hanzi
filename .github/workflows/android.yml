@@ -24,6 +24,8 @@ jobs:
         run: |
           python3 scripts/check_content.py
           ./gradlew :app:testReleaseUnitTest
+      - name: Compilar APK de release
+        run: ./gradlew :app:assembleRelease
       - name: Carregar assinatura persistente
         env:
           HANZI_SIGNING: ${{ secrets.HANZI_SIGNING }}
@@ -46,15 +48,20 @@ jobs:
           with open(os.environ["GITHUB_ENV"], "a") as f:
               f.write(f"HANZI_KEYSTORE={key}\nHANZI_KEY_PASSWORD={password}\n")
           PY
-      - name: Compilar e verificar assinatura
+      - name: Assinar e verificar
         run: |
-          ./gradlew :app:assembleRelease
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk dist/MeiriHanzi-v1.0.apk
-          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs dist/MeiriHanzi-v1.0.apk | tee "$RUNNER_TEMP/apk-signature.txt"
+          version="$(python3 -c 'import json; print(json.load(open("app/build/outputs/apk/release/output-metadata.json"))["elements"][0]["versionName"])')"
+          apk="dist/MeiriHanzi-v$version.apk"
+          signing_tool="$ANDROID_HOME/build-tools/36.0.0/apksigner"
+          "$signing_tool" sign --ks "$HANZI_KEYSTORE" --ks-key-alias meirihanzi \
+            --ks-pass env:HANZI_KEY_PASSWORD --key-pass env:HANZI_KEY_PASSWORD \
+            --out "$apk" app/build/outputs/apk/release/app-release-unsigned.apk
+          "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 4 "$apk"
+          "$signing_tool" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/apk-signature.txt"
           grep -Fx 'Signer #1 certificate SHA-256 digest: fdea6ece8404df5b20286ee3f0feb7d86be8f7a13e4964ae9475a5b6c85ce202' "$RUNNER_TEMP/apk-signature.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: MeiriHanzi-APK
-          path: dist/MeiriHanzi-v1.0.apk
+          path: dist/MeiriHanzi-v*.apk
           if-no-files-found: error
