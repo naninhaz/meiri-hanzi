@@ -15,6 +15,7 @@ android {
         versionName = "1.0"
     }
     buildFeatures { compose = true }
+    testOptions { unitTests.isIncludeAndroidResources = true }
     signingConfigs {
         val keyPath = System.getenv("HANZI_KEYSTORE")
         if (keyPath != null) {
@@ -42,4 +43,6 @@ dependencies {
     implementation("androidx.compose.ui:ui")
     implementation("androidx.work:work-runtime-ktx:2.10.1")
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.16.1")
+    testImplementation("androidx.work:work-testing:2.10.1")
 }
