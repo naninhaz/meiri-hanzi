@@ -35,6 +35,10 @@ O app substitui a imagem atual do bloqueio quando você ativa a integração. De
 
 A progressão é editorial e voltada a iniciantes. As fichas de caracteres individuais não têm selo oficial de nível HSK. A prática de escrita compara visualmente o desenho com dados de traços.
 
+## Testes
+
+O resultado da compilação, da assinatura e dos testes está no [relatório de verificação](VERIFICACAO.md).
+
 ## Compilação e futuras atualizações
 
 O projeto usa JDK 17, Gradle 8.13, Android SDK 36, Kotlin, Jetpack Compose, Material 3 e WorkManager. O workflow **Android** roda em pushes para `main` e sob demanda em **Actions → Android → Run workflow**. Ele verifica o conteúdo, executa testes JVM e disponibiliza o APK como artefato quando a assinatura está configurada.
