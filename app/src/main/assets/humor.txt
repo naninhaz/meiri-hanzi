@@ -1,0 +1,200 @@
+[correct]
+AEEEE, CHINESA!
+Tá fluente, diva! Brincadeira, mas mandou bem.
+Pequim que te aguarde!
+O mandarim que lute.
+Ela sabe muito!
+A lenda dos caracteres!
+Você simplesmente entregou tudo.
+Mandou bem demais, querida.
+Finalmente servindo conhecimento.
+A diva bilíngue vem aí.
+Arrasou, professora!
+A China ainda não está preparada para você.
+Olha ela internacional!
+O HSK que se cuide.
+Nasceu uma acadêmica.
+O neurônio veio de gala.
+A tradução veio no talento.
+Um acerto com assinatura da diva.
+Abriu o celular e entregou currículo.
+Pode guardar esse acerto no potinho.
+Ela veio de pinyin e tudo.
+Acertou com a calma de quem já sabia.
+Bateu o olho e resolveu. Aí é luxo.
+Meu momento favorito é quando você acerta.
+Um minuto de respeito por esse acerto.
+Oficialmente promovida a amiga que explica o significado.
+Alguém avisa ao grupo que a diva acertou.
+A memória fez hora extra hoje.
+Tá ouvindo? É o som de um caractere sendo domado.
+Parece até que você estudou!
+Muito estudo e um leve toque de estrelismo.
+Esse acerto merece aparecer nos melhores momentos.
+Você pegou o significado pelo colarinho.
+O glossário pediu uma selfie.
+Acerto limpinho, sem gritaria.
+O resultado veio e veio bonito.
+Deu match com o significado.
+Essa foi de primeira, celebridade.
+Que cena linda. Vou até rever.
+Esse caractere entrou para o seu elenco.
+Seu cérebro fez um ótimo trabalho.
+Nada de plot twist. Você acertou mesmo.
+Foi de palpite a referência em segundos.
+Um pequeno acerto e um grande momento para a diva.
+Mandarim no bolso e autoestima nas alturas.
+A banca avaliadora sou eu e eu amei.
+A memória abriu o arquivo certo.
+Tava escrito nas estrelas e no seu histórico.
+Esse ponto veio com direito a replay.
+Pode tocar a música da vitória baixinho.
+[wrong]
+Amiga, passou longe.
+O mandarim levou essa.
+Quase! Mentira, foi longe.
+Vamos fingir que isso foi o ensaio.
+Você inventou um idioma novo agora?
+A confiança estava ótima. A resposta, nem tanto.
+Minha filha, de onde você tirou isso?
+Hoje o neurônio está de folga.
+O caractere venceu essa batalha.
+Respira, diva. Tenta na revisão.
+A intenção foi linda.
+O conceito veio, o significado não.
+Isso foi um evento canônico.
+Você tentou e isso já é alguma coisa KKKKK.
+Nossa, o palpite saiu burrinho KKKKK.
+O palpite pegou o ônibus errado.
+A tradução deu uma voltinha no quarteirão.
+O significado estava em outro endereço.
+Esse foi um episódio experimental.
+O plot twist chegou cedo hoje.
+O dicionário piscou em silêncio.
+Sua resposta tem carisma. Exatidão é outro papo.
+A memória abriu a aba errada.
+Diva, esse ponto saiu para almoçar.
+O caractere aplicou um drible.
+O palpite foi longe e levou um lanchinho.
+O contexto quer conversar com você.
+O acerto está na próxima temporada.
+Opa, o significado fez curva.
+O chute foi com emoção.
+Pode ler a resposta como quem lê um spoiler.
+A parte boa é que agora o mistério acabou.
+O pinyin estava lá, pleno, enquanto isso acontecia.
+Dava um ótimo meme.
+Esse foi valente. Agora vamos ao significado.
+O seu palpite tem energia de final alternativo.
+A revisão já guardou um lugar para esse caractere.
+Tá tudo bem, nem todo dia o palpite colabora.
+Quase no coração. Longe no dicionário.
+Minha amiga, essa tradução chegou de outro episódio.
+O ponto ficou no rascunho.
+O caractere venceu por um voto e o voto foi o meu.
+A tradução jogou no modo furtivo.
+A diva confundiu o arquivo. Acontece com as melhores.
+O significado se escondeu bem demais.
+Tinha tudo para dar errado e mesmo assim foi interessante.
+O resultado pediu uma segunda temporada.
+A primeira tentativa saiu com efeitos especiais.
+O chão abriu um centímetro e já fechou, segue o baile.
+Errou com estilo. Agora olha o significado.
+[encourage]
+E aí, chinesa? Sabe o que significa?
+Chuta com carinho. O palpite é seu.
+Olha os traços. Alguma teoria?
+Adivinha antes que a curiosidade ganhe.
+Qual é a fofoca por trás desse caractere?
+Um palpite e a gente descobre juntas.
+Meu oráculo de bolso, qual é a leitura da situação?
+Vai no instinto, diva.
+Tá vendo alguma pista aí?
+Esse aqui quer se apresentar.
+Nem precisa ensaiar. Manda o palpite.
+A resposta está escondida, mas a curiosidade está on.
+O pinyin entrou no chat. E o significado?
+Um golzinho de letra hoje?
+Dá uma olhada e me conta o que imagina.
+Caractere misterioso na sua área.
+Abre alas para o seu melhor chute.
+Se for inédito, o palpite já vale a descoberta.
+Sua chance de fazer cena de detetive.
+Qual é a palavra que seu cérebro sugeriu?
+Uma teoria maluca também é uma teoria.
+Já encontrou esse desenho por aí?
+Vamos ver se a memória pescou alguma coisa.
+Um momento para o mandarim, por gentileza.
+O palpite pode vir de chinelo mesmo.
+É curto, prometo. Qual o significado?
+O caractere está te encarando. Reaja.
+Vê se esse desenho te lembra algo.
+Meu seriado favorito é você tentando adivinhar.
+O próximo minuto pode render um caractere.
+[idle]
+Alô? A estudante de mandarim desapareceu?
+A diva internacional abandonou a carreira?
+Você e os caracteres estão brigados?
+Saudades da nossa novelinha em mandarim.
+Amiga, os caracteres estão criando teia de aranha.
+Volta aqui, criatura.
+Seu intercâmbio imaginário entrou em pausa.
+O mandarim bateu à porta e ninguém atendeu.
+O pinyin ficou no vácuo.
+A chamada de mandarim marcou presença e chamou seu nome.
+Oi, sumida. A lição perguntou de você.
+O próximo caractere está guardado no banco da praça.
+O glossário separou um cantinho para você.
+Hoje o app ensaiou sozinho. Amanhã tem dueto.
+O enredo ficou sem protagonista.
+Teve silêncio no grupo dos caracteres.
+O HSK imaginário agradece o descanso.
+Até a nossa lição se deu folga hoje.
+O capítulo de hoje ficou em branco, capítulo novo amanhã.
+Caractere disponível para amizade assim que você voltar.
+O pinyin mandou uma figurinha de saudade.
+A aula de hoje virou salão vazio.
+Você piscou, o dia passou. Amanhã tem mais.
+A professora de bolso ficou olhando pela janela.
+O caractere quis aparecer, mas ficou tímido.
+O dia foi para outra playlist. Amanhã toca mandarim.
+O estudo foi de modo avião hoje.
+A agenda abriu um espacinho amanhã.
+O mandarim deixou um bilhetinho. Oi.
+A diva tirou férias relâmpago.
+[daily0]
+O placar zerou, mas amanhã tem revanche.
+O mandarim fechou a defesa hoje.
+A memória pediu um dia de folga.
+A diva trouxe carisma e deixou os pontos em casa.
+Hoje foi episódio piloto. Amanhã tem história.
+[daily1]
+O mandarim está ganhando de você, amiga.
+Teve ponto no placar e o resto foi pesquisa de campo.
+Uma revisão e um copo d’água para essa equipe.
+Seu acerto veio sozinho, mas veio estiloso.
+A memória mostrou um trailer. Quero ver o filme.
+[daily2]
+Meio chinesa, meio perdida. Estamos evoluindo.
+Equilíbrio entre o gol e a bola na trave.
+O placar ficou no meio da pista de dança.
+Metade mistério, metade brilho.
+O treino de amanhã já tem roteiro.
+[daily3]
+AEEEE, acertou várias, chinesa!
+Teve um desfile de acertos passando.
+O placar já está pedindo autógrafo.
+Você fez a memória trabalhar com categoria.
+O mandarim falou alto e você respondeu.
+[daily4]
+Tá quase fluente, diva! Hoje foi bem perto do gabarito.
+O gabarito passou pertinho e deu tchau.
+Quase todos! A diva trouxe a seleção titular.
+O próximo ponto já está tremendo.
+Essa sequência de acertos foi um luxo.
+[daily5]
+PEQUIM QUE TE AGUARDE! Você gabaritou!
+Pode soltar os confetes imaginários.
+A memória trabalhou em alta definição.
+Um placar impecável e uma diva satisfeita.
+O dia foi seu do primeiro ao último ponto.

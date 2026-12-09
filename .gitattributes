@@ -1,0 +1,3 @@
+*.bat text eol=crlf
+app/src/main/assets/strokes/ARPHICPL.TXT -whitespace
+app/src/main/assets/strokes/README.md -whitespace

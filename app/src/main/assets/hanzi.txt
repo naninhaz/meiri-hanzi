@@ -1,0 +1,108 @@
+人|rén|pessoa;gente;ser humano|中国人·Zhōngguórén·pessoa chinesa|我认识那个人。|Wǒ rènshi nà ge rén.|Eu conheço aquela pessoa.|Designa pessoas e também indica nacionalidade depois do nome de um país.
+口|kǒu|boca;abertura|门口·ménkǒu·entrada|他张开了口。|Tā zhāngkāi le kǒu.|Ele abriu a boca.|Também aparece em palavras para entradas e aberturas.
+日|rì|dia;sol|日历·rìlì·calendário|今天是五月一日。|Jīntiān shì wǔ yuè yī rì.|Hoje é primeiro de maio.|Em datas, vem depois do número do dia. Na conversa também se usa 号.
+月|yuè|lua;mês|月亮·yuèliang·lua|这个月很忙。|Zhè ge yuè hěn máng.|Este mês está corrido.|Depois de um número, pode indicar um mês do calendário.
+水|shuǐ|água|水果·shuǐguǒ·fruta|我想喝水。|Wǒ xiǎng hē shuǐ.|Quero beber água.|Pode vir diretamente depois de 喝, beber.
+火|huǒ|fogo;chama|火车·huǒchē·trem|火灭了。|Huǒ miè le.|O fogo apagou.|Aparece em palavras relacionadas a calor e combustão.
+山|shān|montanha;monte|山顶·shāndǐng·topo da montanha|那座山很高。|Nà zuò shān hěn gāo.|Aquela montanha é bem alta.|座 é um classificador comum para montanhas.
+木|mù|madeira;árvore|木头·mùtou·madeira|这张桌子是木头做的。|Zhè zhāng zhuōzi shì mùtou zuò de.|Esta mesa é de madeira.|Sozinho é frequente como elemento de compostos e componente gráfico.
+大|dà|grande;enorme|大学·dàxué·universidade|这个房间很大。|Zhè ge fángjiān hěn dà.|Este quarto é grande.|Adjetivo de tamanho, usado antes de um substantivo ou como predicado.
+小|xiǎo|pequeno;pequena;miúdo|小狗·xiǎogǒu·cachorrinho|我的猫很小。|Wǒ de māo hěn xiǎo.|Meu gato é pequeno.|Pode indicar tamanho ou pouca idade.
+一|yī|um;uma;1|一起·yìqǐ·juntos|我有一本书。|Wǒ yǒu yì běn shū.|Tenho um livro.|Na fala, seu tom varia conforme a sílaba seguinte. Em números isolados, lê-se yī.
+二|èr|dois;duas;2|二月·èryuè·fevereiro|今天是二月十日。|Jīntiān shì èr yuè shí rì.|Hoje é dez de fevereiro.|Use 二 em números e datas. Antes de muitos classificadores, costuma-se usar 两.
+三|sān|três;3|三天·sān tiān·três dias|我有三本书。|Wǒ yǒu sān běn shū.|Tenho três livros.|O número costuma vir antes do classificador.
+四|sì|quatro;4|四季·sìjì·quatro estações|桌上有四杯茶。|Zhuō shàng yǒu sì bēi chá.|Há quatro xícaras de chá na mesa.|Compare o quarto tom de sì com o primeiro tom de sān.
+五|wǔ|cinco;5|五月·wǔyuè·maio|现在五点。|Xiànzài wǔ diǎn.|Agora são cinco horas.|Com 点, indica a hora.
+六|liù|seis;6|六月·liùyuè·junho|现在六点。|Xiànzài liù diǎn.|Agora são seis horas.|Em datas, 六月 é o sexto mês.
+七|qī|sete;7|七月·qīyuè·julho|我七点起床。|Wǒ qī diǎn qǐchuáng.|Levanto às sete.|Em mandarim a hora costuma vir antes do verbo.
+八|bā|oito;8|八月·bāyuè·agosto|我八点上课。|Wǒ bā diǎn shàngkè.|Tenho aula às oito.|八月 é agosto. Para duração, use 小时 para horas.
+九|jiǔ|nove;9|九月·jiǔyuè·setembro|我们九点见。|Wǒmen jiǔ diǎn jiàn.|A gente se vê às nove.|九 e 久 soam iguais, mas têm sentidos diferentes.
+十|shí|dez;10|十月·shíyuè·outubro|我有十块钱。|Wǒ yǒu shí kuài qián.|Tenho dez yuans.|Para onze, diga 十一. Para vinte, 二十.
+我|wǒ|eu;mim|我们·wǒmen·nós|我是巴西人。|Wǒ shì Bāxīrén.|Eu sou brasileira.|Pode ser sujeito ou objeto e não muda de forma.
+你|nǐ|você;tu;te|你好·nǐ hǎo·olá|你在家吗？|Nǐ zài jiā ma?|Você está em casa?|Pronome singular informal. 您 é uma alternativa respeitosa.
+他|tā|ele|他们·tāmen·eles|他喝茶。|Tā hē chá.|Ele bebe chá.|他 e 她 se distinguem na escrita, mas têm a mesma pronúncia.
+她|tā|ela|她们·tāmen·elas|她是老师。|Tā shì lǎoshī.|Ela é professora.|Pronome feminino na escrita.
+们|men|marca de plural;sufixo de plural;plural|我们·wǒmen·nós|我们去学校。|Wǒmen qù xuéxiào.|Vamos à escola.|Sufixo de pronomes e de alguns substantivos que se referem a pessoas.
+是|shì|ser;é;são|不是·bú shì·não ser|这是我的书。|Zhè shì wǒ de shū.|Este é o meu livro.|Liga sujeito a uma identidade. Adjetivos normalmente podem ser predicados sem 是.
+不|bù|não;negação|不用·bú yòng·não precisar|我不喝茶。|Wǒ bù hē chá.|Eu não bebo chá.|Antes de outro quarto tom, geralmente soa bú.
+有|yǒu|ter;haver;existir|没有·méiyǒu·não ter|我有一只猫。|Wǒ yǒu yì zhī māo.|Tenho um gato.|Marca posse ou existência. Sua negação é 没有.
+在|zài|estar em;estar;em;localizar-se|现在·xiànzài·agora|我在学校。|Wǒ zài xuéxiào.|Estou na escola.|Indica localização. Antes de verbo também pode indicar ação em curso.
+好|hǎo|bom;boa;bem;ótimo|好吃·hǎochī·saboroso|今天天气很好。|Jīntiān tiānqì hěn hǎo.|O tempo está ótimo hoje.|Na leitura hǎo indica qualidade. Em certos compostos, hào significa gostar.
+来|lái|vir;chegar|回来·huílái·voltar para cá|你来我家吧。|Nǐ lái wǒ jiā ba.|Venha à minha casa.|Indica movimento na direção do falante ou do ponto de referência.
+去|qù|ir;partir|出去·chūqù·sair|我去学校。|Wǒ qù xuéxiào.|Vou à escola.|Indica movimento para outro lugar.
+吃|chī|comer|吃饭·chīfàn·fazer uma refeição|我想吃米饭。|Wǒ xiǎng chī mǐfàn.|Quero comer arroz.|Pode levar o alimento diretamente como objeto.
+喝|hē|beber;tomar|喝水·hē shuǐ·beber água|她不喝咖啡。|Tā bù hē kāfēi.|Ela não toma café.|Use para bebidas. Para comer, use 吃.
+茶|chá|chá|绿茶·lǜchá·chá verde|这杯茶很热。|Zhè bēi chá hěn rè.|Este chá está quente.|杯 conta copos, xícaras e suas porções.
+米|mǐ|arroz;arroz cru;metro|米饭·mǐfàn·arroz cozido|我买了一袋米。|Wǒ mǎi le yí dài mǐ.|Comprei um saco de arroz.|米 é arroz em grão e também a unidade metro em medidas.
+饭|fàn|arroz cozido;refeição;comida|晚饭·wǎnfàn·jantar|饭做好了。|Fàn zuò hǎo le.|A comida está pronta.|Pode significar arroz cozido ou refeição, conforme o contexto.
+书|shū|livro|书包·shūbāo·mochila escolar|这是一本书。|Zhè shì yì běn shū.|Isto é um livro.|本 é o classificador comum de livros.
+学|xué|aprender;estudar|学习·xuéxí·estudar|我每天学习中文。|Wǒ měitiān xuéxí Zhōngwén.|Eu estudo chinês todos os dias.|Pode vir antes de uma matéria ou aparecer em palavras de educação.
+生|shēng|nascer;vida;cru|学生·xuésheng·estudante|小猫出生了。|Xiǎomāo chūshēng le.|O filhote de gato nasceu.|A leitura e o sentido dependem do composto. Em 学生 a segunda sílaba costuma ser neutra.
+校|xiào|escola;instituição de ensino|学校·xuéxiào·escola|我们学校很大。|Wǒmen xuéxiào hěn dà.|Nossa escola é grande.|É geralmente parte de um composto quando significa escola.
+老|lǎo|velho;idoso;antigo|老师·lǎoshī·professor|那棵树很老。|Nà kē shù hěn lǎo.|Aquela árvore é velha.|Em 老师, 老 faz parte do tratamento e não indica a idade do professor.
+师|shī|mestre;professor;instrutor|老师·lǎoshī·professor|王老师在学校。|Wáng lǎoshī zài xuéxiào.|A professora Wang está na escola.|Aparece em nomes de profissões e títulos. Um sobrenome pode vir antes de 老师.
+中|zhōng|meio;centro;central|中国·Zhōngguó·China|猫在房间中。|Māo zài fángjiān zhōng.|O gato está dentro do quarto.|Como zhōng, pode indicar meio ou interior. Como zhòng, tem outros sentidos.
+国|guó|país;nação|国家·guójiā·país|中国很大。|Zhōngguó hěn dà.|A China é muito grande.|Aparece em nomes de países e palavras relativas a nacionalidade.
+文|wén|escrita;textual;texto;língua|中文·Zhōngwén·língua chinesa|我喜欢中文。|Wǒ xǐhuan Zhōngwén.|Eu gosto de chinês.|Em nomes de línguas, pode indicar a língua em sentido amplo.
+字|zì|caractere;letra;símbolo escrito|汉字·Hànzì·caractere chinês|这个字怎么写？|Zhè ge zì zěnme xiě?|Como se escreve este caractere?|Refere-se à unidade escrita. 词 é uma palavra ou unidade lexical.
+汉|hàn|han;chineses han;etnia han|汉语·Hànyǔ·língua chinesa|她会说汉语。|Tā huì shuō Hànyǔ.|Ela sabe falar chinês.|Nome da etnia Han e elemento de palavras como 汉字 e 汉语.
+说|shuō|falar;dizer|说话·shuōhuà·falar|请说慢一点。|Qǐng shuō màn yìdiǎn.|Por favor, fale um pouco mais devagar.|Pode introduzir fala ou ser usado com o nome de um idioma.
+听|tīng|ouvir;escutar|听见·tīngjiàn·ouvir|我喜欢听音乐。|Wǒ xǐhuan tīng yīnyuè.|Gosto de ouvir música.|听 indica a ação de escutar. 听见 enfatiza que se conseguiu ouvir.
+看|kàn|ver;olhar;assistir;ler|看书·kàn shū·ler um livro|他在看电视。|Tā zài kàn diànshì.|Ele está assistindo à TV.|O objeto distingue olhar, ler e assistir, entre outros usos.
+读|dú|ler;ler em voz alta|读书·dú shū·ler ou estudar|请读这个字。|Qǐng dú zhè ge zì.|Por favor, leia este caractere em voz alta.|É comum quando o foco é a leitura ou a pronúncia.
+写|xiě|escrever;redigir|写字·xiě zì·escrever caracteres|我会写我的名字。|Wǒ huì xiě wǒ de míngzi.|Sei escrever meu nome.|Serve para escrever caracteres, textos e nomes.
+问|wèn|perguntar;fazer uma pergunta|问题·wèntí·pergunta ou problema|我想问一个问题。|Wǒ xiǎng wèn yí ge wèntí.|Quero fazer uma pergunta.|Use com a pessoa consultada ou com o assunto da pergunta.
+答|dá|responder;dar resposta|回答·huídá·responder|请回答我的问题。|Qǐng huídá wǒ de wèntí.|Por favor, responda à minha pergunta.|A leitura dá aparece em 回答 e 答案.
+什|shén|que;quê;o que|什么·shénme·o que|这是什么？|Zhè shì shénme?|O que é isto?|O sentido interrogativo vem do conjunto 什么. Nesta palavra, lê-se shén.
+么|me|partícula interrogativa;sufixo interrogativo;partícula;sufixo|怎么·zěnme·como|这个字怎么读？|Zhè ge zì zěnme dú?|Como se lê este caractere?|Sílaba neutra em 什么 e 怎么. O sentido vem da palavra inteira.
+谁|shéi|quem|是谁·shì shéi·quem é|她是谁？|Tā shì shéi?|Quem é ela?|Shéi é comum na fala. Shuí também é uma leitura padrão.
+哪|nǎ|qual;que|哪里·nǎli·onde|你喜欢哪本书？|Nǐ xǐhuan nǎ běn shū?|De qual livro você gosta?|Pode vir antes de um classificador para indicar qual item.
+这|zhè|este;esta;isto;esse;isso|这里·zhèlǐ·aqui|这杯茶是我的。|Zhè bēi chá shì wǒ de.|Este chá é meu.|Indica proximidade. Antes de substantivo costuma vir com classificador.
+那|nà|aquele;aquela;aquilo|那里·nàli·lá|那本书很有意思。|Nà běn shū hěn yǒuyìsi.|Aquele livro é muito interessante.|Indica algo mais distante ou já mencionado.
+里|lǐ|dentro;interior|里面·lǐmiàn·dentro|书在包里。|Shū zài bāo lǐ.|O livro está na mochila.|Depois de um lugar ou recipiente, indica seu interior.
+上|shàng|cima;em cima;subir;acima|上午·shàngwǔ·manhã|书在桌上。|Shū zài zhuō shàng.|O livro está em cima da mesa.|Pode indicar lugar, movimento para cima ou posição anterior em uma sequência.
+下|xià|baixo;embaixo;descer;abaixo|下午·xiàwǔ·tarde|猫在桌子下面。|Māo zài zhuōzi xiàmiàn.|O gato está embaixo da mesa.|Pode indicar lugar, movimento para baixo ou o próximo item de uma sequência.
+前|qián|frente;antes;anterior|前面·qiánmiàn·na frente|学校在前面。|Xuéxiào zài qiánmiàn.|A escola fica logo à frente.|Compare a ideia espacial de 前面 com o uso temporal em 以前.
+后|hòu|atrás;depois;posterior|后面·hòumiàn·atrás|他在我后面。|Tā zài wǒ hòumiàn.|Ele está atrás de mim.|Indica posição atrás ou tempo posterior.
+天|tiān|céu;dia|今天·jīntiān·hoje|今天很冷。|Jīntiān hěn lěng.|Está frio hoje.|Em expressões de duração, 天 significa dia.
+今|jīn|agora;atual;hoje;presente|今年·jīnnián·este ano|今年我学中文。|Jīnnián wǒ xué Zhōngwén.|Este ano estudo chinês.|Em 今天 indica o dia atual e em 今年, o ano atual.
+明|míng|claro;brilhante;seguinte|明天·míngtiān·amanhã|明天见！|Míngtiān jiàn!|Até amanhã!|Em 明天 e 明年 indica o período seguinte. Em 明亮 indica claridade.
+昨|zuó|ontem;dia anterior|昨天·zuótiān·ontem|昨天我在家。|Zuótiān wǒ zài jiā.|Ontem eu estava em casa.|Na fala cotidiana, use a palavra completa 昨天.
+年|nián|ano|明年·míngnián·ano que vem|我学了一年中文。|Wǒ xué le yì nián Zhōngwén.|Estudei chinês por um ano.|Pode indicar uma duração ou vir depois do número de um ano.
+时|shí|tempo;hora;momento|时间·shíjiān·tempo|我没有时间。|Wǒ méiyǒu shíjiān.|Estou sem tempo.|Entra em compostos de tempo, como 时间 e 小时.
+点|diǎn|ponto;hora;um pouco|一点·yìdiǎn·um pouco|现在几点？|Xiànzài jǐ diǎn?|Que horas são?|Depois de numeral, 点 marca hora no relógio. Em 一点 pode indicar pouca quantidade.
+多|duō|muito;muitos;mais|多少·duōshao·quanto|这里的人很多。|Zhèlǐ de rén hěn duō.|Há muita gente aqui.|Em 多少 forma uma pergunta de quantidade.
+少|shǎo|pouco;poucos;menos|很少·hěn shǎo·muito pouco|这里的车很少。|Zhèlǐ de chē hěn shǎo.|Há poucos carros aqui.|Como shǎo, indica pouca quantidade. Shào, em 少年, se refere à juventude.
+很|hěn|muito;bem|很好·hěn hǎo·muito bom|她很高。|Tā hěn gāo.|Ela é alta.|Antes de um adjetivo predicativo, pode soar neutro no contexto.
+也|yě|também|也是·yě shì·também ser|我也想去。|Wǒ yě xiǎng qù.|Eu também quero ir.|Em geral vem antes do verbo ou do adjetivo.
+都|dōu|todos;todas;ambos|都是·dōu shì·todos são|我们都喜欢茶。|Wǒmen dōu xǐhuan chá.|Todos nós gostamos de chá.|Advérbio de inclusão. Em 首都, capital, lê-se dū.
+和|hé|e;com|和平·hépíng·paz|我和她一起去。|Wǒ hé tā yìqǐ qù.|Vou junto com ela.|Liga substantivos e pronomes ou indica companhia.
+的|de|partícula possessiva;partícula atributiva;partícula de posse|我的·wǒ de·meu ou minha|那是我的猫。|Nà shì wǒ de māo.|Aquele é meu gato.|Entre possuidor e objeto, funciona como marcador de posse. Também liga modificadores.
+了|le|partícula aspectual;partícula de mudança;conclusão;mudança de estado|吃了·chī le·comeu|我买了一本书。|Wǒ mǎi le yì běn shū.|Comprei um livro.|Depois do verbo pode marcar ação realizada. No fim da frase também pode marcar mudança.
+吗|ma|partícula de pergunta;partícula interrogativa;interrogação|好吗·hǎo ma·tudo bem?|你是学生吗？|Nǐ shì xuésheng ma?|Você é estudante?|Acrescentada ao fim da afirmação, forma uma pergunta de sim ou não.
+呢|ne|partícula interrogativa;partícula de continuação;partícula de pergunta|你呢·nǐ ne·e você?|我很好，你呢？|Wǒ hěn hǎo, nǐ ne?|Estou bem. E você?|Pode retomar uma pergunta ou indicar continuidade, conforme o contexto.
+家|jiā|casa;lar;família|回家·huí jiā·voltar para casa|我现在回家。|Wǒ xiànzài huí jiā.|Vou voltar para casa agora.|Pode indicar lugar de moradia ou o grupo familiar.
+爸|bà|pai;papai|爸爸·bàba·papai|我爸爸在家。|Wǒ bàba zài jiā.|Meu pai está em casa.|爸爸 é uma forma cotidiana de chamar ou mencionar o pai.
+妈|mā|mãe;mamãe|妈妈·māma·mamãe|我妈妈喜欢茶。|Wǒ māma xǐhuan chá.|Minha mãe gosta de chá.|Em 妈妈 a segunda sílaba é neutra.
+朋|péng|amigo;companheiro|朋友·péngyou·amigo|她是我的朋友。|Tā shì wǒ de péngyou.|Ela é minha amiga.|No uso cotidiano, o sentido de amigo aparece principalmente em 朋友.
+友|yǒu|amigo;amizade|友好·yǒuhǎo·amigável|他们对我很友好。|Tāmen duì wǒ hěn yǒuhǎo.|Eles são muito gentis comigo.|Componente de palavras relativas a amizade e relações amigáveis.
+猫|māo|gato;gata|小猫·xiǎomāo·gatinho|那只猫在睡觉。|Nà zhī māo zài shuìjiào.|Aquele gato está dormindo.|只 é um classificador comum para gatos.
+狗|gǒu|cachorro;cão;cachorra|小狗·xiǎogǒu·cachorrinho|我家有一只狗。|Wǒ jiā yǒu yì zhī gǒu.|Na minha casa tem um cachorro.|Assim como 猫, normalmente usa o classificador 只.
+马|mǎ|cavalo;égua|马上·mǎshàng·já ou imediatamente|那匹马跑得很快。|Nà pǐ mǎ pǎo de hěn kuài.|Aquele cavalo corre bem rápido.|匹 é um classificador usado para cavalos.
+车|chē|carro;veículo|汽车·qìchē·automóvel|那辆车是红色的。|Nà liàng chē shì hóngsè de.|Aquele carro é vermelho.|车 é uma palavra ampla. 辆 conta veículos como carros e bicicletas.
+门|mén|porta;portão|门口·ménkǒu·entrada|请开门。|Qǐng kāi mén.|Por favor, abra a porta.|Também pode ser classificador de matérias ou disciplinas.
+开|kāi|abrir;ligar;dirigir|开车·kāichē·dirigir|请开灯。|Qǐng kāi dēng.|Por favor, acenda a luz.|O objeto determina se o sentido é abrir, ligar ou dirigir.
+关|guān|fechar;desligar|关门·guān mén·fechar a porta|请关灯。|Qǐng guān dēng.|Por favor, apague a luz.|Tem sentidos diferentes em compostos. Aqui indica desligar.
+买|mǎi|comprar|买菜·mǎi cài·fazer compras de alimentos|我想买这本书。|Wǒ xiǎng mǎi zhè běn shū.|Quero comprar este livro.|Compare o terceiro tom de mǎi com o quarto tom de mài, vender.
+卖|mài|vender|卖书·mài shū·vender livros|这里卖茶。|Zhèlǐ mài chá.|Aqui vendem chá.|卖 é vender. O caractere 买 se parece, mas significa comprar.
+钱|qián|dinheiro;dinheiro em espécie|零钱·língqián·troco|这本书多少钱？|Zhè běn shū duōshao qián?|Quanto custa este livro?|A pergunta 多少钱 é útil para descobrir preços.
+爱|ài|amar;amor;adorar|爱好·àihào·passatempo|我爱我的家。|Wǒ ài wǒ de jiā.|Eu amo a minha família.|Pode expressar amor ou gosto forte por algo.
+想|xiǎng|querer;pensar;sentir saudade;desejar|想念·xiǎngniàn·sentir saudade|我想喝茶。|Wǒ xiǎng hē chá.|Quero tomar chá.|Antes de verbo muitas vezes indica vontade. Com uma pessoa pode expressar saudade.
+会|huì|saber fazer;saber;poder;reunião|开会·kāihuì·fazer reunião|我会写这个字。|Wǒ huì xiě zhè ge zì.|Sei escrever este caractere.|Antes de um verbo, pode indicar habilidade aprendida ou possibilidade futura.
+新|xīn|novo;nova;recente|新年·xīnnián·ano novo|这是我的新书。|Zhè shì wǒ de xīn shū.|Este é meu livro novo.|Pode modificar substantivos diretamente.
+旧|jiù|velho;usado;antigo|旧书·jiùshū·livro usado|这是一本旧书。|Zhè shì yì běn jiù shū.|Este é um livro usado.|Para objetos, contrasta com 新. 老 é mais comum para idade de pessoas.
+热|rè|quente;calor|热水·rèshuǐ·água quente|今天很热。|Jīntiān hěn rè.|Hoje está calor.|Descreve temperatura do ambiente, de coisas ou sensação de calor.
+冷|lěng|frio;gelado|冷水·lěngshuǐ·água fria|这杯水很冷。|Zhè bēi shuǐ hěn lěng.|Esta água está fria.|Para uma pessoa, 我很冷 quer dizer que ela está sentindo frio.
+高|gāo|alto;elevado|高兴·gāoxìng·feliz|这个人很高。|Zhè ge rén hěn gāo.|Esta pessoa é alta.|Indica altura ou nível elevado. Em 高兴 forma a palavra feliz.
+白|bái|branco;branca|白色·báisè·cor branca|那只猫是白色的。|Nà zhī māo shì báisè de.|Aquele gato é branco.|Para nomear a cor explicitamente, use 白色.
+红|hóng|vermelho;vermelha|红色·hóngsè·cor vermelha|她有一个红色的包。|Tā yǒu yí ge hóngsè de bāo.|Ela tem uma bolsa vermelha.|Em alguns contextos, também significa popular ou famoso.

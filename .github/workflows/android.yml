@@ -1,0 +1,57 @@
+name: Android
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Preparar SDK
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+      - name: Validar conteúdo e regras de aprendizagem
+        run: |
+          python3 scripts/check_content.py
+          ./gradlew :app:testReleaseUnitTest
+      - name: Carregar assinatura persistente
+        env:
+          HANZI_SIGNING: ${{ secrets.HANZI_SIGNING }}
+        run: |
+          if [ -z "$HANZI_SIGNING" ]; then
+            printf '%s\n' 'Configure o segredo de repositório HANZI_SIGNING para assinar com a mesma chave da v1.0.' >&2
+            exit 1
+          fi
+          umask 077
+          python3 - <<'PY'
+          import base64, json, os, re
+          from pathlib import Path
+          bundle = json.loads(os.environ["HANZI_SIGNING"])
+          password = bundle["password"]
+          if not re.fullmatch(r"[a-f0-9]{64}", password):
+              raise SystemExit("Formato do segredo HANZI_SIGNING inválido")
+          key = Path(os.environ["RUNNER_TEMP"]) / "meirihanzi.p12"
+          key.write_bytes(base64.b64decode(bundle["keystore"], validate=True))
+          print(f"::add-mask::{password}")
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write(f"HANZI_KEYSTORE={key}\nHANZI_KEY_PASSWORD={password}\n")
+          PY
+      - name: Compilar e verificar assinatura
+        run: |
+          ./gradlew :app:assembleRelease
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/MeiriHanzi-v1.0.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose dist/MeiriHanzi-v1.0.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MeiriHanzi-APK
+          path: dist/MeiriHanzi-v1.0.apk
+          if-no-files-found: error
